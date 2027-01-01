@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
+  <title id="title">Mujahid Khan | IT &amp; Network Engineer | Founder of MR Technologies</title>
+  <desc id="desc">A navy-blue banner with an animated network motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06172F"/><stop offset="1" stop-color="#163F77"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#58C7FF"/><stop offset="1" stop-color="#3477EF"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#83B4F0" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="268" rx="22" fill="url(#bg)" stroke="#4071A9" stroke-opacity=".55"/>
+  <rect x="1" y="1" width="958" height="268" rx="22" fill="url(#grid)"/>
+  <g fill="none" stroke="#6ABEFF" stroke-width="1.6" opacity=".47">
+    <path d="M676 47 L744 95 818 42 894 109 852 190 765 207 709 155 744 95 M818 42 L852 190 M709 155 L676 47 M744 95 L852 190 M894 109 L765 207"/>
+    <circle cx="744" cy="95" r="15" stroke-opacity=".5"/><circle cx="852" cy="190" r="18" stroke-opacity=".5"/>
+  </g>
+  <g fill="#72CBFF">
+    <circle cx="676" cy="47" r="4"/><circle cx="818" cy="42" r="4"/><circle cx="894" cy="109" r="5"/><circle cx="765" cy="207" r="5"/><circle cx="709" cy="155" r="4"/>
+    <circle cx="744" cy="95" r="6"><animate attributeName="opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="852" cy="190" r="6"><animate attributeName="opacity" values=".4;1;.4" dur="3s" repeatCount="indefinite"/></circle>
+    <circle r="4" opacity=".95"><animateMotion path="M676 47 L744 95 L852 190 L894 109 L818 42 L744 95 L676 47" dur="8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="42" y="39" width="5" height="20" rx="2.5" fill="url(#accent)"/>
+    <text x="60" y="55" font-size="15" font-weight="bold" fill="#7DC9FF" letter-spacing="1.5">IT &amp; NETWORK ENGINEER</text>
+    <text x="42" y="116" fill="#FFFFFF" font-size="53" font-weight="bold" letter-spacing="-1">Mujahid Khan</text>
+    <text x="45" y="150" font-size="23" fill="#D2E7FF">Founder of MR Technologies</text>
+    <path d="M45 180 H592" stroke="#83B4F0" stroke-opacity=".3"/>
+    <text x="45" y="207" font-size="16" font-weight="bold" fill="#9CD8FF">Infrastructure  ·  Networking  ·  Digital Solutions</text>
+    <text x="45" y="233" font-size="15" fill="#B2C8E0">Lucknow, India</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="216" viewBox="0 0 900 216" role="img" aria-labelledby="title">
+  <title id="title">Practical skills: Desktop support, Windows, LAN and Wi-Fi, TCP/IP, Active Directory basics, and HTML, CSS and JavaScript basics.</title>
+  <defs>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#122F53"/><stop offset="1" stop-color="#0A1F3B"/></linearGradient>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#E7F2FF">
+    <g transform="translate(2 2)">
+      <rect width="288" height="98" rx="12" fill="url(#c)" stroke="#3A6090"/>
+      <g transform="translate(17 20)" stroke="#72CBFF" stroke-width="2.5" fill="none" stroke-linecap="round"><rect x="0" y="4" width="37" height="25" rx="3"/><path d="M18 29v8m-10 0h20M7 12h14m-14 7h10"/></g>
+      <text x="69" y="41" font-size="19" font-weight="bold">Desktop Support</text><text x="69" y="63" font-size="13" fill="#ACCAE7">Hardware · Software</text>
+    </g>
+    <g transform="translate(306 2)">
+      <rect width="288" height="98" rx="12" fill="url(#c)" stroke="#3A6090"/>
+      <g transform="translate(19 27)" fill="#72CBFF"><rect width="15" height="15" rx="1"/><rect x="18" width="15" height="15" rx="1"/><rect y="18" width="15" height="15" rx="1"/><rect x="18" y="18" width="15" height="15" rx="1"/></g>
+      <text x="69" y="41" font-size="19" font-weight="bold">Windows</text><text x="69" y="63" font-size="13" fill="#ACCAE7">Setup · Troubleshooting</text>
+    </g>
+    <g transform="translate(610 2)">
+      <rect width="288" height="98" rx="12" fill="url(#c)" stroke="#3A6090"/>
+      <g transform="translate(17 23)" stroke="#72CBFF" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M1 12Q19 -5 37 12M7 19Q19 7 31 19M13 26Q19 20 25 26"/><circle cx="19" cy="34" r="2.5" fill="#72CBFF"/></g>
+      <text x="69" y="41" font-size="19" font-weight="bold">LAN &amp; Wi-Fi</text><text x="69" y="63" font-size="13" fill="#ACCAE7">Connectivity support</text>
+    </g>
+    <g transform="translate(2 116)">
+      <rect width="288" height="98" rx="12" fill="url(#c)" stroke="#3A6090"/>
+      <g transform="translate(17 25)" stroke="#72CBFF" stroke-width="2.5" fill="none"><rect x="11" y="0" width="16" height="13" rx="2"/><rect x="0" y="26" width="16" height="13" rx="2"/><rect x="22" y="26" width="16" height="13" rx="2"/><path d="M19 13v7H8v6m11-6h11v6"/></g>
+      <text x="69" y="41" font-size="19" font-weight="bold">TCP/IP</text><text x="69" y="63" font-size="13" fill="#ACCAE7">Network fundamentals</text>
+    </g>
+    <g transform="translate(306 116)">
+      <rect width="288" height="98" rx="12" fill="url(#c)" stroke="#3A6090"/>
+      <g transform="translate(17 25)" fill="none" stroke="#72CBFF" stroke-width="2.5"><circle cx="19" cy="9" r="7"/><path d="M7 35v-4a12 12 0 0 1 24 0v4z"/><path d="M2 11v24m34-24v24"/></g>
+      <text x="69" y="41" font-size="18" font-weight="bold">Active Directory</text><text x="69" y="63" font-size="13" fill="#ACCAE7">Administration basics</text>
+    </g>
+    <g transform="translate(610 116)">
+      <rect width="288" height="98" rx="12" fill="url(#c)" stroke="#3A6090"/>
+      <g transform="translate(17 28)" stroke="#72CBFF" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2 0 15l11 13M26 2l11 13-11 13M23 0l-9 32"/></g>
+      <text x="69" y="41" font-size="19" font-weight="bold">Web Foundations</text><text x="69" y="63" font-size="13" fill="#ACCAE7">HTML · CSS · JS basics</text>
+    </g>
+  </g>
+</svg>
