@@ -1,34 +1,47 @@
-<!-- Mujahidkhandyd | GitHub Profile V2 -->
-
-![Mujahid Khan — IT & Network Engineer and Founder of MR Technologies](profile-banner.svg)
+<!-- GitHub Profile V3 — Neon Galaxy Edition -->
 
 <div align="center">
 
-**IT Infrastructure • Technical Support • Business Technology**
+![Mujahid Khan — Network Engineer and Founder of MR Technologies](assets/v3/hero.svg)
 
-[MR Technologies](https://themrtechnologies.com/) · [LinkedIn](https://www.linkedin.com/in/mujahid-khan-itadmin) · [GitHub Projects](https://github.com/Mujahidkhandyd?tab=repositories)
+**Network Engineer · IT Professional · Technology Entrepreneur**
+
+[**MR Technologies**](https://themrtechnologies.com/) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/mujahid-khan-itadmin) &nbsp;·&nbsp; [**GitHub Repositories**](https://github.com/Mujahidkhandyd?tab=repositories)
 
 </div>
 
-## About
+## About me
 
-I'm Mujahid Khan, an IT and networking professional, MCA student, and founder of **MR Technologies** in Lucknow, India. I work on practical IT support, connectivity troubleshooting and digital solutions that help businesses grow.
+I'm **Mujahid Khan**, an IT and networking professional, MCA student and founder of **MR Technologies**, based in Lucknow, India. I focus on practical infrastructure support, connectivity troubleshooting and digital solutions for businesses.
 
-## Technical skills
+- **Professional focus:** network support, desktop troubleshooting, Windows and IT infrastructure.
+- **Building:** business technology solutions, websites and digital QR experiences through MR Technologies.
+- **Learning:** CCNA preparation, Windows Server, cloud fundamentals, cybersecurity and AI-assisted business automation.
 
-**Hands-on experience and foundations**
+## Technology universe
 
-![Desktop support, Windows, LAN and Wi-Fi, TCP/IP, Active Directory basics, and HTML, CSS and JavaScript basics](skills.svg)
+![My technology skills: networking, Windows, desktop support, Active Directory basics, web foundations, and cloud and CCNA learning](assets/v3/skills.svg)
 
-**Currently learning:** CCNA preparation · Windows Server · Cloud fundamentals · Cybersecurity fundamentals · AI and business automation
+My hands-on skills include Windows installation and troubleshooting, hardware and software support, LAN/Wi-Fi troubleshooting, TCP/IP, and foundational Active Directory and web technologies. Cloud and CCNA are current learning areas, not completed certifications.
 
-Learning areas are not claims of completed certifications or advanced expertise.
+## Featured work
 
-## MR Technologies
+![MR Technologies, digital QR menu demos, Drop and web portfolio](assets/v3/showcase.svg)
 
-**Your Dreams. Our Expertise.**
+| Project | Explore |
+| :--- | :--- |
+| **MR Technologies** — official business website and services | [Visit website](https://themrtechnologies.com/) |
+| **Digital QR menus** — restaurant menu design demos | Demo concepts; no public source link |
+| **Drop** — a React/TypeScript drop-shop web project | [Public repository](https://github.com/Mujahidkhandyd/drop) |
+| **Web portfolio** — GitHub Pages repository | [Public repository](https://github.com/Mujahidkhandyd/mujahidkhandyd.github.io) |
 
-Technology services for small businesses, from establishing a digital presence to supporting everyday IT requirements.
+[Explore all public repositories](https://github.com/Mujahidkhandyd?tab=repositories)
+
+## Founder · MR Technologies
+
+> **Your Dreams. Our Expertise.**
+
+Technology solutions for businesses, from digital presence to everyday IT support.
 
 | Digital solutions | IT services |
 | :--- | :--- |
@@ -38,41 +51,31 @@ Technology services for small businesses, from establishing a digital presence t
 
 [Explore MR Technologies →](https://themrtechnologies.com/)
 
-## Selected projects
-
-| Project | About |
-| :--- | :--- |
-| **[MR Technologies](https://themrtechnologies.com/)** | Business website and service showcase |
-| **[Website repository](https://github.com/Mujahidkhandyd/mujahidkhandyd.github.io)** | Public HTML repository |
-| **[Sign-in form](https://github.com/Mujahidkhandyd/my-project)** | Website form practice project |
-| **[drop](https://github.com/Mujahidkhandyd/drop)** | Public TypeScript repository |
-| **[firstpro](https://github.com/Mujahidkhandyd/firstpro)** | Public project repository |
-
-[View all public projects →](https://github.com/Mujahidkhandyd?tab=repositories)
-
 ## GitHub activity
 
-[See live contributions and activity on GitHub →](https://github.com/Mujahidkhandyd#js-contribution-activity-description)
+![Animated public GitHub activity snake](assets/v3/activity-snake.svg)
+
+<sub>The snake visualizes recent public GitHub Events API activity, excluding this profile repository. It is not the native contribution total.</sub>
+
+[**View my live GitHub contribution calendar →**](https://github.com/Mujahidkhandyd#js-contribution-activity-description)
 
 <details>
-<summary>Live statistics and contribution graph (external widgets)</summary>
+<summary>Live GitHub statistics and activity graph</summary>
 
-<a href="https://github.com/Mujahidkhandyd"><img width="46%" src="https://github-readme-stats.vercel.app/api?username=Mujahidkhandyd&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=071D3B&amp;title_color=75BAFF&amp;text_color=E1EAF6&amp;icon_color=2585E7" alt="Live GitHub statistics" /></a>
-<a href="https://github.com/Mujahidkhandyd?tab=repositories"><img width="46%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mujahidkhandyd&amp;layout=compact&amp;hide_border=true&amp;bg_color=071D3B&amp;title_color=75BAFF&amp;text_color=E1EAF6" alt="Languages in public repositories" /></a>
+<div align="center">
+<a href="https://github.com/Mujahidkhandyd"><img width="47%" src="https://github-readme-stats.vercel.app/api?username=Mujahidkhandyd&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=0B1C35&amp;title_color=69DDEA&amp;text_color=E6F2FF&amp;icon_color=629DFF" alt="Live GitHub statistics" /></a>
+<a href="https://github.com/Mujahidkhandyd?tab=repositories"><img width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mujahidkhandyd&amp;layout=compact&amp;hide_border=true&amp;bg_color=0B1C35&amp;title_color=69DDEA&amp;text_color=E6F2FF" alt="Languages used in public repositories" /></a>
+<a href="https://github.com/Mujahidkhandyd"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mujahidkhandyd&amp;bg_color=0B1C35&amp;color=E6F2FF&amp;line=629DFF&amp;point=69DDEA&amp;area=true&amp;hide_border=true" alt="Recent GitHub contribution activity graph" /></a>
+</div>
 
-<a href="https://github.com/Mujahidkhandyd"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mujahidkhandyd&amp;bg_color=071D3B&amp;color=E1EAF6&amp;line=2585E7&amp;point=75BAFF&amp;area=true&amp;hide_border=true" alt="Recent contribution activity graph" /></a>
-
-<sub>Widgets depend on external services. If unavailable, use the native GitHub activity link above. Repository language usage is not a measure of expertise.</sub>
-
+<sub>Optional widgets depend on external services. The native calendar remains available and repository language usage is not a measure of proficiency.</sub>
 </details>
-
----
 
 <div align="center">
 
-**Innovation · Technology · Growth**
+![Keep learning. Keep building.](assets/v3/footer.svg)
 
-Open to IT projects, professional collaborations and business technology opportunities.
+**Open to IT projects, professional collaboration and business technology opportunities.**
 
 [LinkedIn](https://www.linkedin.com/in/mujahid-khan-itadmin) · [MR Technologies](https://themrtechnologies.com/) · [GitHub](https://github.com/Mujahidkhandyd)
 
